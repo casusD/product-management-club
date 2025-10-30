@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			type="text/css"
+			href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+		/>
+
+		<title>Product Management Club</title>
+	</head>
+	<body>
+		<!-- Sprite -->
+
+		<svg style="display: none">
+			<symbol id="arrowRight" viewBox="0 0 13 14">
+				<g>
+					<path
+						d="M6.18018 0.75L12.2502 6.82L6.18018 12.89"
+						stroke-width="1.5"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+					<path
+						d="M0.75 6.82007L11.75 6.82007"
+						stroke-width="1.5"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+				</g>
+			</symbol>
+		</svg>
+
+		<!-- Header -->
+		<header id="header" class="header">
+			<div class="container">
+				<div class="header__inner">
+					<img class="logo" src="img/logo.png" alt="" />
+
+					<nav id="nav" class="nav">
+						<a id="navLink" class="nav__item" href="#about">About</a>
+						<a id="navLink" class="nav__item" href="#products">Sprint</a>
+						<button class="btn btn--small">
+							Join
+							<svg class="btn__arrow">
+								<use xlink:href="#arrowRight"></use>
+							</svg>
+						</button>
+					</nav>
+
+					<button id="burger" class="burger" type="button">
+						<span class="burger__item">Menu</span>
+					</button>
+				</div>
+			</div>
+		</header>
+
+		<!-- Intro -->
+
+		<div id="intro" class="intro">
+			<div class="intro__content">
+				<h1 class="intro__title">UWaterlooPMC</h1>
+
+				<div class="intro__subtitle">UWaterloo Product Management Club</div>
+
+				<button class="btn btn--big">
+					Join
+					<svg class="btn__arrow">
+						<use xlink:href="#arrowRight"></use>
+					</svg>
+				</button>
+			</div>
+
+			<img class="intro__img" src="img/intro-img.png" alt="" />
+		</div>
+		<!-- /.intro -->
+
+		<!-- Products -->
+
+		<div id="products" class="products">
+			<h3 class="products__title">Product Sprints</h3>
+			<div class="container">
+				<div class="products__item">
+					<div class="products__content content--left">
+						<div class="products__subtitle">Club Activities</div>
+						<div class="products__text">
+							At UWaterloo Product Management Club, we aim to nurture the next
+							generation of Product Managers using Product Sprints as our
+							primary club activity in which anyone can learn about the product
+							process used in the industry. Learn more here!
+						</div>
+					</div>
+					<div class="products__photo">
+						<img
+							class="products__img img--right"
+							src="img/products/products-1.svg"
+							alt=""
+						/>
+					</div>
+				</div>
+
+				<div class="products__item">
+					<div class="products__photo">
+						<img
+							class="products__img img--left"
+							src="img/products/products-2.svg"
+							alt=""
+						/>
+					</div>
+
+					<div class="products__content content--right">
+						<div class="products__subtitle">Professional Mentorship</div>
+						<div class="products__text">
+							Throughout the term, we have a team of dedicated mentors
+							volunteering to help guide our team in completing product sprints,
+							providing workshops, and fireside chats to develop the skills of
+							our team.
+						</div>
+					</div>
+				</div>
+
+				<div class="products__item">
+					<div class="products__content content--left">
+						<div class="products__subtitle">ProdCon!</div>
+						<div class="products__text">
+							Every term we will try our best to hold several product hackathons
+							in which anyone can participate to create the best solution to a
+							given case problem given by our sponsors. Gather a team and join
+							the competition!
+						</div>
+					</div>
+
+					<div class="products__photo">
+						<img
+							class="products__img img--right"
+							src="img/products/products-3.svg"
+							alt=""
+						/>
+					</div>
+				</div>
+			</div>
+			<!-- /.container -->
+		</div>
+		<!-- /.products -->
+
+		<!-- Sponsors -->
+
+		<div class="sponsors">
+			<!-- <div class="container"> -->
+			<div class="sponsors__title">Our Sponsors</div>
+			<div class="sponsors__slider">
+				<div id="sponsorsSlider">
+					<div class="slick__item">
+						<img
+							class="sponsors__logo"
+							src="img/sponsors/sponsors-1.png"
+							alt=""
+						/>
+					</div>
+					<div class="slick__item">
+						<img
+							class="sponsors__logo"
+							src="img/sponsors/sponsors-2.png"
+							alt=""
+						/>
+					</div>
+					<div class="slick__item">
+						<img
+							class="sponsors__logo"
+							src="img/sponsors/sponsors-3.png"
+							alt=""
+						/>
+					</div>
+					<div class="slick__item">
+						<img
+							class="sponsors__logo"
+							src="img/sponsors/sponsors-4.png"
+							alt=""
+						/>
+					</div>
+					<div class="slick__item">
+						<img
+							class="sponsors__logo"
+							src="img/sponsors/sponsors-5.png"
+							alt=""
+						/>
+					</div>
+					<div class="slick__item">
+						<img
+							class="sponsors__logo"
+							src="img/sponsors/sponsors-6.png"
+							alt=""
+						/>
+					</div>
+				</div>
+			</div>
+			<!-- /.sponsors__slider -->
+
+			<!-- </div> -->
+			<!-- /.container -->
+		</div>
+		<!-- /.sponsors -->
+
+		<!-- About -->
+
+		<div id="about" class="about">
+			<div class="about__title">What's a Product Sprint?</div>
+			<div class="container">
+				<div class="about__inner">
+					<div class="about__item">
+						<div class="about__img">
+							<img src="img/about/about-1.png" alt="" />
+						</div>
+						<div class="about__content">
+							<h4 class="about__subtitle">Discovery</h4>
+
+							<p class="about__text">
+								Research the company, its market, and the problem the market
+								faces, then validate the problem through customer discovery.
+							</p>
+						</div>
+					</div>
+
+					<div class="about__item">
+						<div class="about__img">
+							<img src="img/about/about-2.png" alt="" />
+						</div>
+						<div class="about__content">
+							<h4 class="about__subtitle">Solution</h4>
+
+							<p class="about__text">
+								Brainstorm and prioritize features using different product
+								management frameworks, then define a minimum viable product.
+							</p>
+						</div>
+					</div>
+
+					<div class="about__item">
+						<div class="about__img">
+							<img src="img/about/about-3.png" alt="" />
+						</div>
+						<div class="about__content">
+							<h4 class="about__subtitle">Build</h4>
+
+							<p class="about__text">
+								Create your solution by designing mockups or developing
+								prototypes then iterate on it after testing it with potential
+								users.
+							</p>
+						</div>
+					</div>
+
+					<div class="about__item">
+						<div class="about__img">
+							<img src="img/about/about-4.png" alt="" />
+						</div>
+						<div class="about__content">
+							<h4 class="about__subtitle">Compete</h4>
+
+							<p class="about__text">
+								Summ rize your findings then pitch product in ront of judges the
+								live conference, explaining why it will achieve market success.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- /.container -->
+		</div>
+		<!-- /.about -->
+
+		<!-- Join -->
+
+		<div class="container">
+			<div class="join">
+				<svg
+					class="join__bg"
+					width="100%"
+					height="248"
+					viewBox="0 0 1024 248"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<rect y="50" width="100%" height="198" rx="20" fill="#42AAAB" />
+					<g clip-path="url(#clip0_0_1)">
+						<path
+							d="M97.7352 59.0013C97.6108 59.0013 97.4656 58.9807 97.3411 58.9188L68.7169 47.5312C68.3228 47.3661 68.0739 46.9948 68.0739 46.5822V9.57243C68.0739 9.24235 68.2398 8.93291 68.4887 8.74724C68.7584 8.56157 69.0903 8.49968 69.4014 8.5822L97.7145 17.0404L126.028 8.5822C126.339 8.47905 126.691 8.54094 126.94 8.74724C127.21 8.93291 127.355 9.24235 127.355 9.57243V46.5822C127.355 46.9948 127.106 47.3868 126.712 47.5312L98.0878 58.9188C97.9841 58.9601 97.8597 59.0013 97.7352 59.0013ZM70.1481 45.8808L97.7352 56.8558L125.322 45.8808V10.9546L98.0256 19.1034C97.8389 19.1653 97.6315 19.1653 97.4241 19.1034L70.1481 10.9546V45.8808Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M126.339 10.604C126.235 10.604 126.131 10.5833 126.048 10.5627L97.7352 2.10451L69.4221 10.5627C68.8828 10.7277 68.3021 10.4183 68.1361 9.8613C67.9702 9.32492 68.2813 8.74729 68.8414 8.58225L97.4656 0.0415341C97.6522 -0.0203551 97.8597 -0.0203551 98.0671 0.0415341L126.691 8.58225C127.231 8.74729 127.562 9.32492 127.376 9.8613C127.21 10.3152 126.795 10.604 126.339 10.604Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M97.7351 57.7427V17.9067L126.339 9.57227V46.582L97.7351 57.7427Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M132.064 107.378C131.898 107.378 131.752 107.337 131.607 107.275L108.708 95.8874C108.355 95.7224 108.127 95.3511 108.127 94.9591V69.3576C108.127 69.0275 108.293 68.6974 108.563 68.5118C108.853 68.3261 109.206 68.2642 109.517 68.388L132.043 76.7843L154.569 68.388C154.901 68.2642 155.253 68.3055 155.523 68.5118C155.793 68.6974 155.959 69.0275 155.959 69.3576V94.9797C155.959 95.3717 155.73 95.7224 155.378 95.9081L132.541 107.275C132.395 107.358 132.229 107.378 132.064 107.378ZM110.201 94.3196L132.064 105.191L153.926 94.3196V70.8429L132.437 78.8679C132.209 78.9504 131.939 78.9504 131.711 78.8679L110.222 70.8429V94.3196H110.201Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M154.963 70.3888C154.838 70.3888 154.714 70.3682 154.59 70.327L132.064 61.9306L109.538 70.327C108.998 70.5333 108.397 70.2651 108.21 69.7287C108.003 69.1923 108.272 68.5941 108.812 68.4084L131.711 59.847C131.939 59.7645 132.209 59.7645 132.437 59.847L155.336 68.3878C155.876 68.5941 156.145 69.1923 155.938 69.7081C155.772 70.1207 155.378 70.3888 154.963 70.3888Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M132.064 106.14V77.6712L154.963 69.3574V94.9589L132.064 106.14Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M63.3862 133C63.2825 133 63.158 132.979 63.0543 132.938L28.7052 121.571C28.2904 121.427 28 121.035 28 120.581V75.0304C28 74.7003 28.1659 74.3909 28.4356 74.1846C28.7052 73.9989 29.0579 73.937 29.369 74.0402L63.3862 85.3247L97.4033 74.0402C97.7145 73.937 98.0671 73.9783 98.3367 74.1846C98.6064 74.3703 98.7723 74.7003 98.7723 75.0304V120.581C98.7723 121.035 98.4819 121.427 98.0671 121.55L63.718 132.938C63.5936 132.979 63.4899 133 63.3862 133ZM30.0742 119.838L63.3862 130.875L96.6981 119.838V76.4745L63.718 87.4083C63.5106 87.4702 63.2825 87.4702 63.0543 87.4083L30.0742 76.4745V119.838Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M97.7353 76.0622C97.6316 76.0622 97.5071 76.0416 97.4034 76.0003L63.3862 64.7158L29.3691 76.0003C28.8298 76.186 28.249 75.8972 28.0623 75.3401C27.8756 74.8038 28.166 74.2055 28.7261 74.0405L63.0751 62.6529C63.2825 62.591 63.5107 62.591 63.7389 62.6529L98.0879 74.0405C98.6272 74.2261 98.9176 74.8038 98.7517 75.3401C98.565 75.794 98.1501 76.0622 97.7353 76.0622Z"
+							fill="#5BDBC2"
+						/>
+						<path
+							d="M63.3862 86.212V131.762L97.7352 120.581V75.0513L63.3862 86.212Z"
+							fill="#5BDBC2"
+						/>
+					</g>
+				</svg>
+				<div class="join__inner">
+					<div class="join__title">
+						<p>UWaterloo Product</p>
+						<p>Management Club</p>
+					</div>
+					<button class="btn btn--big">
+						Join
+						<svg class="btn__arrow">
+							<use xlink:href="#arrowRight"></use>
+						</svg>
+					</button>
+				</div>
+			</div>
+			<!-- /.join -->
+		</div>
+		<!-- /.container -->
+
+		<!-- Footer -->
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__links">
+					<h4 class="footer__title">Follow Us</h4>
+
+					<div class="follow__social">
+						<img src="img/social/facebook.svg" alt="" />
+						<img src="img/social/twitter.svg" alt="" />
+						<img src="img/social/instagram.svg" alt="" />
+						<img src="img/social/pinterest.svg" alt="" />
+						<img src="img/social/youtube.svg" alt="" />
+					</div>
+				</div>
+
+				<div class="footer__content">
+					<div class="footer__join">
+						<img class="footer__logo" src="img/logo.png" alt="" />
+						<div class="footer_text">
+							There are many variations of passages of Lorem Ipsum available,
+							but the majority have suffered alteration in some form, by
+							injected humour,
+						</div>
+
+						<button class="btn btn--small btn--footer">
+							Join
+							<svg class="btn__arrow arrow--footer">
+								<use xlink:href="#arrowRight"></use>
+							</svg>
+						</button>
+					</div>
+
+					<div class="footer__contact">
+						<h4 class="footer__subtitle">Contact Us</h4>
+						<div class="footer__address">
+							<p>303 5th Ave #1309, New York, NY</p>
+							<p>10016, United States</p>
+						</div>
+					</div>
+				</div>
+				<!-- /.footer__content -->
+			</div>
+			<!-- /.container -->
+		</footer>
+		<!-- /.footer -->
+
+		<!-- JavaScript -->
+		<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+		<script src="script.js"></script>
+	</body>
+</html>
